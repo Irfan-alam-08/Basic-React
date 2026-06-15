@@ -1,0 +1,17 @@
+.countries {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+.visited-flags {
+    margin-top: 20px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+.visited-flag {
+    width: 50px;
+    height: auto;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}

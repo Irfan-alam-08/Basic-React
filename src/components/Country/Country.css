@@ -1,0 +1,9 @@
+.country {
+    border: 1px solid #ccc;
+    border-radius: 20px;
+    margin: 20px;
+    padding: 20px;
+}
+.toggle-button-effect {
+    background-color: darkgray;
+}
